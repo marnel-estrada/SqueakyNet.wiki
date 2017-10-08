@@ -1,0 +1,3 @@
+Welcome to the SqueakyNet wiki!
+
+Sample link to [[Another SqueakyNet Page]]
